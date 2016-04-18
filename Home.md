@@ -11,5 +11,5 @@ TC-OS is:
 ## How do I edit TC-OS?
 I'm not sure why you'd want to edit TC-OS, but okay. Just dive into the code, and take a poke around. I won't give full specifics yet, but feel free to make syntax look nice, and to add features of your own. I will add comments to the code to make it easier for you to understand.
 
-## Why is everything so rushed?
+## Why does it appear like everything so rushed?
 I don't do coding all the time, and I have other things to take care of, so I make changes quickly and often.
