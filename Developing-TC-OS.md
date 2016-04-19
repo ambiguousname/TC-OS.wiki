@@ -72,3 +72,28 @@ break;
 If you don't know what a switch statement is yet, I advise you go here: [Switch Statements](http://www.w3schools.com/js/js_switch.asp)
 
 All the commands go in there. Once you're comfortable with switch statements, you can look at the code, and add your own switch case. Just make sure it isn't similar to any other switch case.
+
+### Example Code
+Let's say I want to make some code that says hello to me when someone types in hello. First, I head to the getCommand function, and insert the case 'hello'.
+```javascript
+function getCommand(){
+switch(input.value){
+case 'hello':
+break;
+}
+}
+```
+I then put in my code:
+```javascript
+window.alert("Hello!");
+```
+The my finished code looks like this: 
+function getCommand(){
+switch(input.value){
+case 'hello':
+window.alert("hello!");
+break;
+//Other switch statements down below.
+}
+}
+And that's how you develop for TC-OS!
