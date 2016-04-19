@@ -70,3 +70,5 @@ break;
 ```
 
 If you don't know what a switch statement is yet, I advise you go here: [Switch Statements](http://www.w3schools.com/js/js_switch.asp)
+
+All the commands go in there. Once you're comfortable with switch statements, you can look at the code, and add your own switch case. Just make sure it isn't similar to any other switch case.
