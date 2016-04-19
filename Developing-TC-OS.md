@@ -53,3 +53,20 @@ The full variable is used to change what the text overall looks like. It affects
 ```javascript
 full.innerHTML = "Haha! You don't have access to anything now!";
 ```
+
+### Breaking down the code, part 2
+
+All input for TC-OS UI is detected using a switch statement. Here's the code:
+```javascript
+input.addEventListener("input",getCommand);
+
+function getCommand(){
+switch(input.value){
+case 'blah':
+blah
+break;
+}
+}
+```
+
+If you don't know what a switch statement is yet, I advise you go here: [Switch Statements](http://www.w3schools.com/js/js_switch.asp)
