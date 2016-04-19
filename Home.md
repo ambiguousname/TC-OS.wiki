@@ -9,7 +9,7 @@ TC-OS is:
 * And a program where practically anything is acceptable. If you can find a way to make Galaga and implement it into TC-OS, your pull request will most likely be accepted. Or if you make a program that allows you to poke a hot dog, pull request accepted.
 
 ## How do I edit TC-OS?
-I'm not sure why you'd want to edit TC-OS, but okay. Just dive into the code, and take a poke around. I won't give full specifics yet, but feel free to make syntax look nice, and to add features of your own. I will add comments to the code to make it easier for you to understand.
+I'm not sure why you'd want to edit TC-OS, but okay. Just dive into the code, and take a poke around. Or, you could look at this wiki page: [Developing for TC-OS](https://github.com/Tyly04/TC-OS/wiki/Developing-for-TC-OS)
 
 ## Why does it appear like everything so rushed?
 I don't do coding all the time, and I have other things to take care of, so I make changes quickly and often.
