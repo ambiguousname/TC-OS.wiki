@@ -1,7 +1,10 @@
 ## Table of Contents
 [What was TC-OS?](#what-was-tc-os)
+
 [What is TC-OS?](#what-is-tc-os)
+
 [What will TC-OS become?](#what-will-tc-os-become)
+
 [Awe-Inspiring Speech Here](#awe-inspiring-speech-here)
 ## What was TC-OS?
 TC-OS was a text-based "Operating System", and was in a style similar to a DOS. Now it's more "graphically based". It was made one day from someone who thought that they could make an "Operating System" using javascript. Of course, you can't actually make an operating system using Javascript. You can make something similar to an Operating System, but it's really not close.
