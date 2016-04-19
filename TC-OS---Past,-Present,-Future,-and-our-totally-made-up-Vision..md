@@ -51,4 +51,4 @@ We're going to survive!"
 
 Today, we celebrate our Independence Day!
 
-- Speech from Independence Day from the President played by Bill Pullman
+Speech from Independence Day from the President played by Bill Pullman
