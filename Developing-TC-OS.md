@@ -4,6 +4,8 @@ So, you want to develop TC-OS? Great! So there are a couple of things you need t
 [Requirements](#requirements)
 
 [Let's get started] (#lets-get-started)
+
+[Example Code] (#example-code)
 ## Requirements
 
 ### PC Specifications
@@ -73,7 +75,7 @@ If you don't know what a switch statement is yet, I advise you go here: [Switch 
 
 All the commands go in there. Once you're comfortable with switch statements, you can look at the code, and add your own switch case. Just make sure it isn't similar to any other switch case.
 
-### Example Code
+## Example Code
 Let's say I want to make some code that says hello to me when someone types in hello. First, I head to the getCommand function, and insert the case 'hello'.
 ```javascript
 function getCommand(){
