@@ -90,6 +90,7 @@ I then put in my code:
 window.alert("Hello!");
 ```
 The my finished code looks like this: 
+```javascript
 function getCommand(){
 switch(input.value){
 case 'hello':
@@ -98,4 +99,5 @@ break;
 //Other switch statements down below.
 }
 }
+```
 And that's how you develop for TC-OS!
