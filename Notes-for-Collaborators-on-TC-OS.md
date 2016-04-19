@@ -1,0 +1,1 @@
+New versions will be posted in new branches. Once we believe that a version is ready, we create a pull request. It will then be flagged for review by me, and assigned to one of you. Once everyone has reviewed it, and the code works fine, we merge the pull request.
