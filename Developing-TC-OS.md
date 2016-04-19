@@ -20,11 +20,14 @@ You need to know Javascript and HTML. Shouldn't be too hard to learn. W3 Schools
 ### Breaking down the code
 So, let's break down the TC-OS code. First, there are a few variables you need to know:
 
-    full = document.getElementById("full");`
+```javascript
+
+full = document.getElementById("full");
  
-    input = document.getElementById("input");`
+input = document.getElementById("input");
  
-    output = document.getElementById("output");`
+output = document.getElementById("output");
+```
 
 So, let's breakdown what all these are. If you load up TC-OS UI you'll get a console that has a black background and something that will say:
 
@@ -32,16 +35,21 @@ So, let's breakdown what all these are. If you load up TC-OS UI you'll get a con
 
 #### The input variable
 
-The input variable is the console with the black background. The input variable is used in a switch statement to detect what the user is putting in.
+The input variable is the console with the black background. The input variable is used in a switch statement to detect what the user is putting in. Here's some example code:
+```javascript
+input.addEventListener("input", myFunction);
+```
 
 #### The output variable
 
 The output variable is where the text appears that welcomes you to TC-OS UI. The output variable is used to change what the text shown is. Here's an example line of code that changes the output variable:
-
-    output.innerHTML = "Hello!";
+```javascript
+output.innerHTML = "Hello!";
+```
 
 #### The full variable
 
 The full variable is used to change what the text overall looks like. It affects both the output and the input variable. So, say, if you wanted to make it so the user didn't have access to the console, you could change it using the full variable using:
-
-    full.innerHTML = "Haha! You don't have access to anything now!";
+```javascript
+full.innerHTML = "Haha! You don't have access to anything now!";
+```
